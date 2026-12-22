@@ -442,7 +442,7 @@ jobs:
             fi
             echo '<p align="center">'
             echo "  <a href=\"${DL}/wallet-arm64-v8a.apk\">"
-            echo '    <img src="https://raw.githubusercontent.com/junksidetm/assests/d8774837b8c8658389ea37193a77a9a100414bc5/Images/badges/SVG%20-%20Version/Android%20Direct%20Link%20Frame.svg" alt="Direct APK Download" width="290" />'
+            echo '    <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/d8774837b8c8658389ea37193a77a9a100414bc5/Images/badges/SVG%20-%20Version/Android%20Direct%20Link%20Frame.svg" alt="Direct APK Download" width="290" />'
             echo '  </a>'
             echo '</p>'
             echo

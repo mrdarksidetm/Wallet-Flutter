@@ -193,7 +193,7 @@ class _AboutPageState extends ConsumerState<AboutPage> {
                     title: 'Abhijeet Yadav',
                     subtitle: 'Developer',
                     showDivider: false,
-                    onTap: () => _launchUrl('https://github.com/junksidetm'),
+                    onTap: () => _launchUrl('https://github.com/mrdarksidetm'),
                   ),
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
@@ -208,7 +208,7 @@ class _AboutPageState extends ConsumerState<AboutPage> {
                             ),
                             label: 'Github',
                             onTap: () =>
-                                _launchUrl('https://github.com/junksidetm'),
+                                _launchUrl('https://github.com/mrdarksidetm'),
                           ),
                         ),
                         const SizedBox(width: 10),
@@ -247,7 +247,7 @@ class _AboutPageState extends ConsumerState<AboutPage> {
                     subtitle: 'View source code repository on GitHub',
                     showDivider: true,
                     onTap: () =>
-                        _launchUrl('https://github.com/junksidetm/Wallet-Flutter'),
+                        _launchUrl('https://github.com/mrdarksidetm/Wallet-Flutter'),
                   ),
                   SettingsActionTile(
                     icon: Symbols.shield_lock_rounded,
