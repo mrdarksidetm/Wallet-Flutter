@@ -97,7 +97,7 @@ class AppUpdate {
 
 class UpdateService {
   final String repoUrl =
-      'https://api.github.com/repos/junksidetm/Wallet-Flutter/releases/latest';
+      'https://api.github.com/repos/mrdarksidetm/Wallet-Flutter/releases/latest';
   final Dio _dio = Dio();
   static const _platform = MethodChannel('com.mrdarksidetm.wallet/app_info');
 

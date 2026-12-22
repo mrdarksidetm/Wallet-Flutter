@@ -31,7 +31,7 @@ Measured on `Improv` after the main merge (generated `*.g.dart` and `isar_commun
 | Branches | Only `main` and `Improv` remain. `sandbox/Improv` was merged in first, so its landing-page redesign is kept. The Dependabot branches were deleted; their bumps are folded into M6. |
 | Tags/releases | Removed `v.4.5.5` (typo duplicate of v4.0.5), `v1.4.1` (same commit as v2.0.1) and `v1.0.0-b12`. Renamed `v1.0.0-b14` → `v4.5.5` (release "Wallet v4.5.5"). Same tag set on GitHub, GitLab and Codeberg. |
 | Release tagging | CI now tags `v<pubspec version>` and releases only once per version. Notes come from `release-notes/v<version>.md`. |
-| Links | In-app links, the updater API and the landing page point to `github.com/junksidetm/Wallet-Flutter`. |
+| Links | In-app links, the updater API and the landing page point to `github.com/mrdarksidetm/Wallet-Flutter`. |
 | Robustness | Recurring check runs once per launch. Isar inspector is debug-only. Updater version compare tolerates suffixes. |
 | Size | Removed 7 unused icon font declarations (~35 MB). |
 | A11y | Tooltips added to 25 icon buttons. |
